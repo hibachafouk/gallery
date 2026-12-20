@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Accessible Photo Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body onload="addTabFocus()">
+  <header>
+    <h1>Interactive Accessible Photo Gallery</h1>
+    <p id="instructions">Hover over an image with your mouse or navigate with the Tab key to preview it.</p>
+  </header>
+
+  <main>
+    <div id="image" role="img" aria-label="Hover over an image below to display here.">
+      Hover over an image below to display here.
+    </div>
+
+    <section class="gallery" aria-label="Photo thumbnails">
+      <figure class="thumbnail-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/24701-nature-natural-beauty.jpg/640px-24701-nature-natural-beauty.jpg"
+             alt="Sunlit green valley and mountain ridge under a clear sky"
+             onmouseover="upDate(this)"
+             onmouseleave="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+        <figcaption>Mountain Valley</figcaption>
+      </figure>
+
+      <figure class="thumbnail-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Basic_human_body_by_Alan_Sved_white_background.png/320px-Basic_human_body_by_Alan_Sved_white_background.png"
+             alt="Calm ocean waves rolling onto a sandy shoreline at dusk"
+             onmouseover="upDate(this)"
+             onmouseleave="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+        <figcaption>Coastal Horizon</figcaption>
+      </figure>
+
+      <figure class="thumbnail-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/PNG_transparency_demonstration_1.png/640px-PNG_transparency_demonstration_1.png"
+             alt="Colorful glossy dice arranged on a bright surface"
+             onmouseover="upDate(this)"
+             onmouseleave="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+        <figcaption>Color &amp; Light</figcaption>
+      </figure>
+
+      <figure class="thumbnail-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Example.jpg/640px-Example.jpg"
+             alt="Classic sample landscape photograph showing open scenery"
+             onmouseover="upDate(this)"
+             onmouseleave="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+        <figcaption>Open Scenery</figcaption>
+      </figure>
+
+      <figure class="thumbnail-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/240px-Wikipedia-logo-v2.svg.png"
+             alt="Jigsaw globe emblem representing shared knowledge and discovery"
+             onmouseover="upDate(this)"
+             onmouseleave="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+        <figcaption>Global Knowledge</figcaption>
+      </figure>
+
+      <figure class="thumbnail-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Meetup_Logo.png/320px-Meetup_Logo.png"
+             alt="Bold red geometric emblem representing community gatherings"
+             onmouseover="upDate(this)"
+             onmouseleave="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+        <figcaption>Community Emblem</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
